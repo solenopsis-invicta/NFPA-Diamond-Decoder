@@ -1,0 +1,64 @@
+Categories:
+  - Science & Education
+License: GPL-3.0-or-later
+WebSite: https://github.com/solenopsis-invicta/NFPA-Diamond-Decoder
+SourceCode: https://github.com/solenopsis-invicta/NFPA-Diamond-Decoder
+IssueTracker: https://github.com/solenopsis-invicta/NFPA-Diamond-Decoder/issues
+
+AutoName: NFPA Diamond Decoder
+Name: NFPA Diamond Decoder
+Summary: Decode NFPA 704 hazard diamonds and US DOT hazmat placards offline.
+Description: |-
+    NFPA Diamond Decoder is a universal NFPA 704 hazard diamond decoder and a
+    complete US DOT hazmat placard reference.
+
+    ''NFPA diamond tool'': Tap a quadrant to set its rating. Blue (health), red
+    (flammability) and yellow (instability) accept ratings 0-4; the white quadrant
+    accepts 16 special-hazard symbols including water reactive (struck-through W),
+    oxidizer, SA, ACID, ALK, COR, CRY, biohazard, poison, radiation, EXP,
+    compressed gas, IRR, environmental hazard and health hazard. Every selection
+    shows the meaning, hazards, what to be aware of, numbered safety instructions,
+    and the kinds of materials that could likely be labeled that way. A complete
+    placard summary table builds up section by section as you set ratings, and can
+    be printed or saved as PDF.
+
+    ''Hazmat placard gallery'': The app opens on a gallery of 51 US DOT hazmat
+    placards, labels and markings (from Wikimedia Commons). Each one opens a
+    detail page with its division meaning per 49 CFR, the classes of materials it
+    could likely be used for in general, and multi-step response guidance in the
+    spirit of the Emergency Response Guidebook.
+
+    No permissions, no ads, no tracking, no network access. Works fully offline.
+    For reference only — always consult official sources (SDS, ERG, 49 CFR) in
+    real emergencies.
+
+RepoType: git
+Repo: https://github.com/solenopsis-invicta/NFPA-Diamond-Decoder.git
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0
+    sudo:
+      - sdkmanager "platforms;android-34" "build-tools;34.0.0" >/dev/null
+    output: NFPA-DiamondDecoder.apk
+    build:
+      # Manual (non-Gradle) build: aapt2 -> javac -> d8 -> zip -> zipalign
+      - SDK=$$SDK$$
+      - BT=$$SDK$$/build-tools/34.0.0
+      - PLATFORM=$$SDK$$/platforms/android-34/android.jar
+      - mkdir -p build/classes build/dex
+      - $$SDK$$/build-tools/34.0.0/aapt2 compile --dir res -o build/res.zip
+      - $$SDK$$/build-tools/34.0.0/aapt2 link -o build/unsigned.apk -I $PLATFORM --manifest AndroidManifest.xml --min-sdk-version 24 --target-sdk-version 34 --version-code 1 --version-name 1.0 --auto-add-overlay build/res.zip
+      - find src -name '*.java' > build/sources.txt
+      - javac --release 11 -classpath $PLATFORM -d build/classes @build/sources.txt
+      - jar cf build/classes.jar -C build/classes .
+      - $$SDK$$/build-tools/34.0.0/d8 --release --lib $PLATFORM --min-api 24 --output build/dex build/classes.jar
+      - cp build/unsigned.apk NFPA-DiamondDecoder.apk
+      - cd build/dex && zip -u ../unsigned.apk classes.dex && cd ../..
+      - $$SDK$$/build-tools/34.0.0/zipalign -f 4 build/unsigned.apk NFPA-DiamondDecoder.apk
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1

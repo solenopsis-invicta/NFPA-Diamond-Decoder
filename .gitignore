@@ -1,0 +1,6 @@
+sdk-cache/
+build/
+s2.png
+*.keystore
+NFPA-DiamondDecoder.apk
+local.properties

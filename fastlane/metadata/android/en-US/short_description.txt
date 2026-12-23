@@ -1,0 +1,1 @@
+Decode NFPA 704 hazard diamonds and US DOT hazmat placards offline.

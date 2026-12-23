@@ -1,0 +1,3 @@
+First release: NFPA 704 diamond decoder with 16 special-hazard glyphs,
+safety instructions, placard summary printing, and a gallery of 51 US DOT
+hazmat placards with meaning and response guidance.

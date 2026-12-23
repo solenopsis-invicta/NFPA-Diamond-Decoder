@@ -1,0 +1,305 @@
+[
+ {
+  "res": "plk_dangclass1",
+  "title": "1 - Explosives",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dangclass1.svg?width=512"
+ },
+ {
+  "res": "plk_1991_united_states_hazmat_placard___explosives_1_1",
+  "title": "1.1 - Mass Explosion hazard",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_United_States_Hazmat_Placard_-_Explosives_1.1.svg?width=512"
+ },
+ {
+  "res": "plk_1991_united_states_hazmat_placard___explosives_1_2b",
+  "title": "1.2 - Projection hazard",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_United_States_Hazmat_Placard_-_Explosives_1.2B.svg?width=512"
+ },
+ {
+  "res": "plk_1991_united_states_hazmat_placard___explosives_1_4___blank",
+  "title": "1.3 - Fire/minor blast hazard",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_United_States_Hazmat_Placard_-_Explosives_1.4_-_Blank.svg?width=512"
+ },
+ {
+  "res": "plk_1991_united_states_hazmat_placard___explosives_1_4___blank",
+  "title": "Minor Explosion hazard",
+  "cat": "Placard"
+ },
+ {
+  "res": "plk_1991_united_states_hazmat_placard___explosives_1_5___blank",
+  "title": "Very insensitive mass explosion hazard",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_United_States_Hazmat_Placard_-_Explosives_1.5_-_Blank.svg?width=512"
+ },
+ {
+  "res": "plk_1991_united_states_hazmat_placard___explosives_1_6n",
+  "title": "Extremely insensitive explosive, no mass explosion hazard",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_United_States_Hazmat_Placard_-_Explosives_1.6N.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___flammable_gas",
+  "title": "2.1 - Flammable gas",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Flammable_Gas.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___non_flammable_gas",
+  "title": "2.2 - Non-flammable gas",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Non-Flammable_Gas.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___oxygen",
+  "title": "2.2 - Alternate placard for",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Oxygen.svg?width=512"
+ },
+ {
+  "res": "plk_dot_hazmat_class_2_3",
+  "title": "2.3 - Poisonous gas",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DOT_hazmat_class_2.3.svg?width=512"
+ },
+ {
+  "res": "plk_1998___united_states_hazmat_placard___inhalation_hazard___cl",
+  "title": "2.3 - Alternate placard for poisonous gases that require *Inhalation Hazard*.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1998_-_United_States_Hazmat_Placard_-_Inhalation_Hazard_-_Class_2.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___flammable",
+  "title": "3 - Flammable Liquid",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Flammable.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___combustible",
+  "title": "3 - Alternate placard, for materials that have a flash point at or above 100\u00a0\u00b0F (38\u00a0\u00b0C).",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Combustible.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___fuel_oil",
+  "title": "3 - Alternate placard, for",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Fuel_Oil.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___gasoline",
+  "title": "3 - Alternate placard, for",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Gasoline.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___flammable_solid",
+  "title": "4.1 - Flammable solid",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Flammable_Solid.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___spontaneously_combusti",
+  "title": "4.2 - Material ignites on contact with air or can self ignite without external ignition or heat source.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Spontaneously_Combustible.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___dangerous_when_wet",
+  "title": "4.3 - Spontaneously combusts or gives off flammable or toxic gases when exposed to water.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Dangerous_When_Wet.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___oxidizer",
+  "title": "5.1 -",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Oxidizer.svg?width=512"
+ },
+ {
+  "res": "plk_2007___united_states_hazmat_placard___organic_peroxide",
+  "title": "5.2 - Organic Peroxide",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007_-_United_States_Hazmat_Placard_-_Organic_Peroxide.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___poison",
+  "title": "6.1 - For materials not in",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Poison.svg?width=512"
+ },
+ {
+  "res": "plk_hazmat_class_6_toxic",
+  "title": "6.1 - Alternate placard, for use with materials not in",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HAZMAT_Class_6_Toxic.svg?width=512"
+ },
+ {
+  "res": "plk_dot_hazmat_class_6___pg_iii",
+  "title": "6.1 - Alternate placard, for use with less toxic materials, in",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DOT_hazmat_Class_6_-_PG_III.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___radioactive",
+  "title": "7 -",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Radioactive.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___corrosive",
+  "title": "8 - Substances that destroy skin or corrode steel or aluminum in a specified period of time.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Corrosive.svg?width=512"
+ },
+ {
+  "res": "plk_2011___united_states_hazmat_label___miscellaneous_hazardous_",
+  "title": "9 - Other hazardous materials not covered by the above categories.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011_-_United_States_Hazmat_Label_-_Miscellaneous_Hazardous_Materials.svg?width=512"
+ },
+ {
+  "res": "plk_1977_united_states_placard___dangerous",
+  "title": "Optional placard, for replacing multiple placards on vehicles carrying small quantities of different hazardous materials.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1977_United_States_Placard_-_Dangerous.svg?width=512"
+ },
+ {
+  "res": "plk_un_adr___limited_quantity___surface",
+  "title": "Dangerous goods packaged in small quantities (such as for retail distribution) and pose less risk than larger or bulk shipments. The placard is only used in sea transport.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UN_ADR_-_Limited_Quantity_-_Surface.svg?width=512"
+ },
+ {
+  "res": "plk_un_transport_pictogram___pollution",
+  "title": "Placard for select cargos that are classified as a marine pollutant.",
+  "cat": "Placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UN_transport_pictogram_-_pollution.svg?width=512"
+ },
+ {
+  "res": "plk_1977_united_states_placard___flammable_solid_use_no_water",
+  "title": "4.3 - Phased out between 2000 - 2004, in favor of the 4.3 'Dangerous When Wet' placard.",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1977_United_States_Placard_-_Flammable_Solid_Use_No_Water.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___harmful",
+  "title": "6.1b - Used for less toxic materials. Replaced by *6.1 PG III*.",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Harmful.svg?width=512"
+ },
+ {
+  "res": "plk_dot_hazmat___marine_pollutant",
+  "title": "Phased out on 14 January 2010, in favor of the international version, featuring the dead fish and tree.",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DOT_hazmat_-_Marine_Pollutant.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_placard___organic_peroxide",
+  "title": "5.2 - Phased out from 2007 to 2014 in favor of the current design, which features a red top half.",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Placard_-_Organic_Peroxide.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_label___explosive_subsidiary_lab",
+  "title": "1 - Subsidiary Risk label - Risk of explosion, however this risk is not the primary hazard posed by this material.",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Label_-_Explosive_Subsidiary_Label.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_label___flammable_liquid",
+  "title": "3 - Flammable Liquid",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Label_-_Flammable_Liquid.svg?width=512"
+ },
+ {
+  "res": "plk_dot_hazmat_class_6_2",
+  "title": "6.2 -",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DOT_hazmat_class_6.2.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_label___radioactive_i",
+  "title": "7 - Extremely low level radiation - Category I",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Label_-_Radioactive_I.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_label___radioactive_ii",
+  "title": "7 - Low level radiation - Category II",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Label_-_Radioactive_II.svg?width=512"
+ },
+ {
+  "res": "plk_1991___united_states_hazmat_label___radioactive_iii",
+  "title": "7 - Higher level radiation - Category III",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_-_United_States_Hazmat_Label_-_Radioactive_III.svg?width=512"
+ },
+ {
+  "res": "plk_2004___united_states_hazmat_label___fissile",
+  "title": "7 - Contains",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2004_-_United_States_Hazmat_Label_-_Fissile.svg?width=512"
+ },
+ {
+  "res": "plk_2011___united_states_hazmat_label___miscellaneous_hazardous_",
+  "title": "9 - Other hazardous materials not covered by the above categories.",
+  "cat": "Label"
+ },
+ {
+  "res": "plk_2017___united_states_hazmat_label___lithium_battery",
+  "title": "9 - Marking for packages containing",
+  "cat": "Label",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017_-_United_States_Hazmat_Label_-_Lithium_Battery.svg?width=512"
+ },
+ {
+  "res": "plk_dot_hazmat___danger___fumigation",
+  "title": "Warning label, that a container, rail car or vehicle has been",
+  "cat": "Marking",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DOT_hazmat_-_Danger_-_Fumigation.svg?width=512"
+ },
+ {
+  "res": "plk_dot_hazmat___keep_away_from_heat",
+  "title": "Keep awy from heat - For package shipped by aircraft, that are self-reactive substances of Division 4.1 or organic peroxides of Division 5.2",
+  "cat": "Marking",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DOT_hazmat_-_Keep_Away_From_Heat.svg?width=512"
+ },
+ {
+  "res": "plk_un_adr___limited_quantity___surface",
+  "title": "Surface transport (Sea, road, rail)",
+  "cat": "Marking"
+ },
+ {
+  "res": "plk_un_adr___limited_quantity___air",
+  "title": "Air transport",
+  "cat": "Marking",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UN_ADR_-_Limited_Quantity_-_Air.svg?width=512"
+ },
+ {
+  "res": "plk_orm_d_label",
+  "title": "ORM-D label, used for limited quantities intended for retail sale or personal use. Discontinued on 1 January 2021 and replaced by the \"Limited Quantity Mark\".",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ORM-D_Label.svg?width=512"
+ },
+ {
+  "res": "plk_orm_d_air___label",
+  "title": "ORM-D label, used for limited quantities intended for retail sale or personal use, that could travel by air. Discontinued on 31 December 2012 and replaced by the \"Limited Quantity - Air Mark\".",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ORM-D-AIR_-_Label.svg?width=512"
+ },
+ {
+  "res": "plk_orm_d___cartridges__small_arms___label",
+  "title": "Same as the ORM-D, but specifically for firearm ammunition, that can travel by air.",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ORM-D_-_Cartridges%2C_Small_Arms_-_Label.svg?width=512"
+ },
+ {
+  "res": "plk_orm_d_air___cartridges__small_arms___label",
+  "title": "Same as the ORM-D-AIR, but specifically for firearm ammunition, that can travel by air.",
+  "cat": "Former placard",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ORM-D-AIR_-_Cartridges%2C_Small_Arms_-_Label.svg?width=512"
+ }
+]
